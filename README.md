@@ -1,3 +1,6 @@
+# This is the code for AAAI 2026 paper: Autonomous Concept Drift Threshold Determination
+
+
 **To generate CIFAR10-CD dataset, run `cifar10_preprocess.ipynb`.**
 
 **For experiments that our method DTD boosts classic drift detectors and SOTA method PUDD, run the following command:**
